@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+        .parent>p{
+            display:inline-block;
+            font-size: 30px;
+           
+        }
+        .parent{
+            position:fixed;
+            top:0;
+            width:100%;
+            background-color: black;
+            color:white;
+            z-index: 1;
+        }
+        .child>p{
+            display:inline-block;
+            padding-left:50px;
+            font-size: 30px;
+           
+            
+        }
+        .child{
+            display:inline;
+             padding-left:700px;
+             
+         
+
+        }
+        #a1{
+            
+            font-size: 20px;
+            
+        }
+        #a1>h1{
+            /* z-index: 1; */
+            position:absolute;
+            top: 50%;
+            left: 50%;
+        }
+        .sub div {
+    display: inline-block;
+    position: relative;;
+    width: 22%;
+    margin: 1%;
+    margin-left: 20px;
+
+    
+}
+.sub div p{
+    position:absolute;
+    background-color: black;
+    color: white;
+    top: 0;
+    left: 0;
+}
+
+.sub img {
+    width: 100%;
+    height: 200px;
+    
+}
+.sub1 div {
+    display: inline-block;
+    position: relative;;
+    width: 22%;
+    margin: 1%;
+    margin-left: 20px;;
+    
+}
+.sub1 div p{
+    position:absolute;
+    background-color: black;
+    color: white;
+    top: 0;
+    left: 0;
+}
+
+.sub1 img {
+    width: 100%;
+    height: 200px;
+    
+}
+.sub2 div{
+    display: inline-block;
+    position: relative;;
+    width: 22%;
+    margin: 1%;
+    margin-left: 20px;
+}
+
+
+.sub2 img {
+    width: 100%;
+    height: 200px;
+    
+}
+.sub2 button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #f1f1f1;
+    font-weight: 1000;
+}
+.sub3 input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+}
+.sub3 button{
+    
+    margin-top: 10px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    width: 50%;
+    margin: 10px;
+}
+#a14 img{
+    marging: 30px;
+    padding: 20px;
+}
+#a15 p{
+    width: 100%;
+    background-color: black;
+    color:white;
+    bottom: 0;
+    font-size: 30px;
+    text-align: center;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+    <p>
+  <strong>BR</strong> Architects
+    </p>
+        <div class="child">
+            <p>About</p>
+            <p>Contact</p>
+            <p>Projects</p>
+        </div>
+    </div>
+    <div class="container">
+        <div id="a1">
+            <img src="https://www.w3schools.com/w3images/architect.jpg" alt="image">
+            <h1><span style="background-color:grey; color: white;">BR</span>Architects</h1> 
+            <h2>Projects</h2> 
+        </div>
+        <div class="sub">
+            <div id="a2">
+            <img src="https://www.w3schools.com/w3images/house5.jpg" alt="image">
+            <p>Summer House</p>
+        </div>
+        <div id="a3">
+            <img src="https://www.w3schools.com/w3images/house2.jpg" alt="">
+            <p>Brick House</p>
+        </div>
+        <div id="a4"> 
+            <img src="https://www.w3schools.com/w3images/house3.jpg" alt="">
+            <p> Renovated</p>
+        </div>
+        <div id="a5">
+            <img src="https://www.w3schools.com/w3images/house4.jpg" alt="">
+            <p>Barn House</p>
+        </div>
+        </div>
+        <div class="sub1">
+            <div id="a6">
+                <img src="https://www.w3schools.com/w3images/house2.jpg" alt="">
+                <p>Summer House</p>
+            </div>
+            <div id="a7">
+                <img src="https://www.w3schools.com/w3images/house5.jpg" alt="">
+                <p>Brick House</p>
+            </div>
+            <div id="a8">
+                <img src="https://www.w3schools.com/w3images/house4.jpg" alt="">
+                <p>Renovated House</p>
+            </div>
+            <div id="a9">
+                <img src="https://www.w3schools.com/w3images/house3.jpg" alt="">
+                <p>Barn House</p>
+            </div>
+        </div>
+        <h2>About</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+        <div class="sub2">
+            <div id="a10">
+                <img src="https://www.w3schools.com/w3images/team2.jpg" alt="">
+            <h1>John Doe</h1>
+            <p style="color: grey;">CEO & Founder</p>
+            <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+            <button  >Contact</button>
+            </div>
+            <div id="a11">
+                <img src="https://www.w3schools.com/w3images/team1.jpg" alt="">
+                <h1>Jane Doe</h1>
+                <p style="color: grey;">Architect</p>
+                <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+                <button  >Contact</button>
+            </div>
+            <div id="a12">
+                <img src="https://www.w3schools.com/w3images/team3.jpg" alt="">
+                <h1>Mike Ross</h1>
+                <p style="color: grey;">Architect</p>
+                <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+                <button >Contact</button>
+            </div>
+            <div id="a13">
+                <img src="https://www.w3schools.com/w3images/team4.jpg" alt="">
+                <h1>Dan Star</h1>
+                <p style="color: grey;">Architect</p>
+                <p>Phasellus eget enim eu lectus faucibus vestibulum. Suspendisse sodales pellentesque elementum.</p>
+                <button  >Contact</button>
+            </div>
+        </div>
+        <h2 >CONTACT</h2>
+        <P>Lets get in touch and talk about your next project.</P>
+        <div class="sub3">
+            <input type="Name" placeholder="Name" > <br>
+            <input type="E-Mail" placeholder="E-mail"> <br>
+            <input type="Subject" placeholder="Subject"> <br>
+            <input type="Comment" placeholder="Comment">
+            <button>Send Message</button>
+        </div> 
+        <div id="a14">
+            <img src="https://www.w3schools.com/w3images/map.jpg" alt="">
+        </div>
+        <div id="a15">
+            <p>Powered by Ishita Jaha Sayed</p>
+             
+        </div>
+        
+
+    </div>
+</body>
+</html>
